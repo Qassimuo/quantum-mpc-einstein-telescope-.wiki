@@ -11,9 +11,14 @@ Eindhoven University of Technology (TU/e)
 Search terms: N.G.M. Rademakers AVIS TU Eindhoven Active Vibration Isolation
 [TUe]( https://research.tue.nl/en/studentTheses/modelling-identification-and-multivariable-control-of-an-active-v/ )
 -----------
+Advanced LIGO Seismic Isolation
+https://www.ligo.caltech.edu/page/vibration-isolation
 
+Advanced LIGO Seismic Isolation and Control
+https://dcc.ligo.org/LIGO-G1400398/public
 Einstein Telescope
 
+-------------------------------------------------------------------------------
 Einstein Telescope
 
 Europe's next-generation gravitational wave observatory and a highly relevant application domain for large-scale active vibration isolation and predictive control.
