@@ -9,7 +9,7 @@ Original research on a 6-DOF Active Vibration Isolation System (AVIS), forming t
 
 Eindhoven University of Technology (TU/e)
 Search terms: N.G.M. Rademakers AVIS TU Eindhoven Active Vibration Isolation
-
+[TUe]( https://research.tue.nl/en/studentTheses/modelling-identification-and-multivariable-control-of-an-active-v/ )
 -----------
 
 Einstein Telescope
